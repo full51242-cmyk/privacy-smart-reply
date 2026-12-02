@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Smart Reply Assistant – Privacy Policy</title>
+<style>
+  :root { --bg:#ffffff; --fg:#1f2328; --muted:#57606a; --accent:#0a66c2; --line:#d8dee4; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#14181d; --fg:#e6edf3; --muted:#9aa5b1; --accent:#58a6ff; --line:#2d333b; }
+  }
+  body { margin:0; background:var(--bg); color:var(--fg);
+         font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; line-height:1.65; }
+  main { max-width: 760px; margin: 0 auto; padding: 40px 20px 64px; }
+  h1 { font-size: 1.8rem; margin: 0 0 4px; }
+  h2 { font-size: 1.15rem; margin: 32px 0 8px; padding-top: 16px; border-top: 1px solid var(--line); }
+  .meta { color: var(--muted); margin-bottom: 24px; }
+  a { color: var(--accent); }
+  ul { padding-left: 22px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Smart Reply Assistant – Privacy Policy</h1>
+  <p class="meta">Last updated: 3 December 2026</p>
+
+  <p>Smart Reply Assistant (“the extension”) helps you draft comments on LinkedIn posts. This policy explains what data the extension handles and how.</p>
+
+  <h2>What the extension does</h2>
+  <p>When you click the Reply button next to a LinkedIn comment box, the extension reads the text of that post and generates a draft comment. You review the draft, edit it if you like, and post it yourself. The extension never posts anything automatically.</p>
+
+  <h2>Data we handle</h2>
+  <ul>
+    <li><strong>Post text:</strong> the text of the post you click Reply on, used only to generate your draft.</li>
+    <li><strong>Settings:</strong> your preferences (such as reply length), saved locally in your browser.</li>
+  </ul>
+
+  <h2>How your data is processed</h2>
+  <ul>
+    <li><strong>On-device AI:</strong> if your browser supports built-in AI (Gemini Nano), the draft is generated on your device and the post text does not leave your browser.</li>
+    <li><strong>Server fallback:</strong> if on-device AI is not available, the post text is sent over HTTPS to our server, which passes it to a third-party AI model provider to generate the draft and returns the result to you.</li>
+  </ul>
+
+  <h2>What we store</h2>
+  <ul>
+    <li>We do not store the post text or the generated comments.</li>
+    <li>To prevent abuse, our server may keep a short-lived request counter (rate limit) associated with an IP address or anonymous identifier. It is not used for tracking, profiling, or advertising.</li>
+  </ul>
+
+  <h2>What we do not do</h2>
+  <ul>
+    <li>We do not sell your data or share it for advertising.</li>
+    <li>We do not use your data for any purpose other than generating the draft you requested.</li>
+    <li>We do not collect your LinkedIn login, messages, contacts, or profile information.</li>
+    <li>We do not use your data to determine creditworthiness or for lending purposes.</li>
+  </ul>
+
+  <h2>Third-party services</h2>
+  <p>We use hosting and infrastructure providers (for example Vercel for hosting and Upstash for rate limiting) and a third-party AI model provider. They process requests only as needed to operate the service.</p>
+
+  <h2>Your choices</h2>
+  <p>You can stop all data processing at any time by removing the extension from your browser. Because we do not keep post text or drafts, there is no personal content for us to delete.</p>
+
+  <h2>Changes to this policy</h2>
+  <p>If this policy changes, we will update the date at the top of this page.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about this policy: <a href="mailto:full51242@gmail.com">full51242@gmail.com</a></p>
+</main>
+</body>
+</html>
